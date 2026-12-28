@@ -1,4 +1,4 @@
-# Warehouse Layout & Order Picking Optimizer
+# Warehouse Layout Optimizer
 
 A high-performance full-stack web application for warehouse inventory layout optimization and graph-based order picking route minimization.
 
